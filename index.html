@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration System</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  font-family:Arial, sans-serif;
+  background:#020617;
+  color:#fff;
+  margin:0;
+}
+nav{
+  background:#111827;
+  padding:15px;
+  text-align:center;
+}
+nav a{
+  color:#9ca3af;
+  margin:0 15px;
+  text-decoration:none;
+}
+nav a:hover{color:#38bdf8;}
+section{
+  padding:40px 20px;
+  max-width:500px;
+  margin:auto;
+  display:none;
+}
+section.active{display:block;}
+h1{text-align:center;color:#38bdf8;}
+input,select,textarea{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  background:#020617;
+  border:1px solid #1e293b;
+  color:#fff;
+  border-radius:6px;
+}
+button{
+  width:100%;
+  padding:12px;
+  background:#38bdf8;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+.student{
+  background:#111827;
+  padding:10px;
+  margin-top:10px;
+  border-radius:6px;
+}
+#message{text-align:center;margin-top:10px;}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#" onclick="showPage('home')">Home</a>
+  <a href="#" onclick="showPage('register')">Register</a>
+  <a href="#" onclick="showPage('about')">About</a>
+  <a href="#" onclick="showPage('contact')">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="active">
+  <h1>Home</h1>
+  <p style="text-align:center">
+    Welcome to the Student Registration System
+This web application is designed to help manage student information in a simple, organized, and efficient way.
+ The system allows users to register students by entering their basic academic details, including student name, student ID, university, and department.
+The main goal of this project is to demonstrate the practical use of core JavaScript concepts such as DOM manipulation, event handling, input validation,
+ and dynamic content updates without reloading the page. 
+
+All user inputs are carefully validated to ensure accurate and logical data entry.
+This project was developed as an individual academic assignment for the JavaScript Programming course. It follows all required technical and functional guidelines,
+ including proper user feedback, clean code structure, and real-time interaction.
+
+By using this system, users can easily add student records, view registered students instantly, and interact with the application smoothly.
+ The project does not rely on any JavaScript frameworks and is built using only HTML, CSS, and Vanilla JavaScript.
+Thank you for using the Student Registration System..
+  </p>
+</section>
+
+<!-- REGISTER -->
+<section id="register">
+  <h1>Register Student</h1>
+
+  <input id="name" placeholder="Student Name">
+  <input id="id" placeholder="Student ID">
+  <input id="university" placeholder="University">
+
+  <select id="department">
+    <option value="">Select Department</option>
+    <option>Computer Science</option>
+    <option>Information Technology</option>
+    <option>Business Administration</option>
+  </select>
+
+  <button onclick="registerStudent()">Register</button>
+
+  <div id="message"></div>
+  <div id="list"></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h1>About</h1>
+  <p>
+   If you have any questions, feedback, or suggestions regarding this Student Registration System, please feel free to reach out. 
+   
+   This project was created for educational purposes and aims to demonstrate practical JavaScript skills in a real-world scenario.
+You can use the contact form to send your message.
+
+All submitted information will be handled responsibly and used only to improve the system.
+Thank you for your interest and support.
+  </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h1>Contact Us</h1>
+
+  <input placeholder="Your Name">
+  <input placeholder="Your Email">
+  <textarea rows="4" placeholder="Your Message"></textarea>
+
+  <button onclick="sendMessage()">Send Message</button>
+  <div id="contactMsg"></div>
+</section>
+
+<script src="project.js"></script>
+</body>
+</html>
